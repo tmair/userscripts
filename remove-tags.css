@@ -1,0 +1,23 @@
+/* ==UserStyle==
+@name         BR24 Remove Tags
+@name:en      BR24 Remove Tags
+@name:de      BR24 Tags entfernen
+@description  Removes the tags from the BR24 website, making it cleaner and easier to read.
+@description:en Removes the tags from the BR24 website, making it cleaner and easier to read.
+@description:de Entfernt die Tags von der BR24-Website und macht sie sauberer und leichter lesbar.
+ 
+@author       Thomas
+@namespace    https://github.com/tmair
+@supportURL   https://github.com/tmair/userscripts
+ 
+@version      1.0.0
+@license      MPL2.0
+@preprocessor default
+@grant GM_addStyle
+@run-at document-start
+@match https://br.de/nachrichten/*
+==/UserStyle== */
+
+li:has([href*="/nachrichten/suche?param="]) {
+    display: none;
+}
